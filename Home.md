@@ -1,1 +1,1 @@
-Welcome to the TaxiMicroService wiki!
+An application that allows to order a taxi. Main users of application are passengers - which order taxi ride - and drivers - which are notified by app about new order. App provides also support for many others features like driver navigation to destination, chat between driver and passenger, driver dashboard, notifications system, admin panel. Application is based on microservices architecture.
